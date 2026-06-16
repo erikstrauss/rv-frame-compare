@@ -1,18 +1,19 @@
 +++
 title       = "RV Frame Compare"
 description = "Side-by-side frame comparison with wipe, difference, and overlay modes for OpenRV review sessions."
-date        = 2026-05-12T00:00:00Z
+date        = 2026-06-11T00:00:00Z
 draft       = false
 
 version = "1.0.0"
-author  = "test-contributor"
+author  = "erikstrauss"
 license = "Apache-2.0"
 
 host_app = ["OpenRV"]
 tags     = ["review", "utility", "workflow"]
 
 [params]
-  repoPath = "plugins/rv-frame-compare"
+  repoUrl   = "https://github.com/erikstrauss/rv-frame-compare"
+  repoOwner = "erikstrauss"
 +++
 
 ## Overview
@@ -24,8 +25,6 @@ side-by-side without leaving the session. Three comparison modes are supported:
 - **Difference** — subtracts pixel values and amplifies the result for easy spotting of subtle changes
 - **Overlay** — blends two sources at a configurable opacity
 
-This plugin was created as a test case for the ORI plugin registry deployment workflow.
-
 ## Requirements
 
 | Requirement | Version |
@@ -36,18 +35,12 @@ This plugin was created as a test case for the ORI plugin registry deployment wo
 
 ## Installation
 
-### OpenRV
-
-1. Download the plugin package from the repository (see link above).
-2. Copy the `rv-frame-compare/` folder into your RV support path:
+1. Clone or download this repository.
+2. Copy the plugin folder into your RV support path:
    - **macOS**: `~/Library/Application Support/RV/Mu/`
    - **Linux**: `~/.rv/Mu/`
 3. Restart OpenRV.
 4. Open **Preferences → Packages** and enable **RV Frame Compare**.
-
-### Verify
-
-After restarting, a **Frame Compare** panel should appear in the **View** menu.
 
 ## Usage
 
